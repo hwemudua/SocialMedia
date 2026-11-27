@@ -83,9 +83,10 @@ pA <- ggplot(sm, aes(Year)) +
   geom_line(aes(y = va_mean), colour = blue, linewidth = 1.5) +
   annotate("text", x = last + 0.4, y = v2, label = "Virginia", colour = blue, fontface = "bold", hjust = 0, size = 4.2) +
   annotate("text", x = last + 0.4, y = sm$us_mean[sm$Year == last], label = "U.S.", colour = grey, fontface = "bold", hjust = 0, size = 4.2) +
-  annotate("text", x = last + 0.4, y = 9,  label = "Limit: 9.0\n(since 2024)", colour = grey, hjust = 0, size = 3.5, lineheight = 0.9) +
-  annotate("text", x = last + 0.4, y = 12, label = "Old limit: 12.0\n(2012-2023)", colour = grey, hjust = 0, size = 3.5, lineheight = 0.9) +
-  scale_x_continuous(expand = expansion(mult = c(0.02, 0.2))) +
+  annotate("text", x = last + 0.4, y = 9,  label = "Limit: 9.0 (since 2024)", colour = grey, hjust = 0, vjust = 1.5, size = 3.5) +
+  annotate("text", x = last + 0.4, y = 12, label = "Old limit: 12.0 (2012-2023)", colour = grey, hjust = 0, vjust = -0.5, size = 3.5) +
+  scale_x_continuous(breaks = seq(2000, 2025, 5), expand = expansion(mult = c(0.02, 0.02))) +
+  coord_cartesian(xlim = c(2000, last + 6), clip = "off") +
   scale_y_continuous(limits = c(0, NA), expand = expansion(mult = c(0, 0.05))) +
   labs(title = if (pct >= 50) sprintf("Virginia's fine-particle air pollution has fallen by more than half since %d", first)
                else sprintf("Virginia's fine-particle air pollution is down about %.0f%% since %d", pct, first),
