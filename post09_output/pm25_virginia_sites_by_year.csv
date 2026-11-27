@@ -1,0 +1,408 @@
+"site","state","county","Year","pm25"
+"51-13-20","Virginia","Arlington",2000,14.855
+"51-520-6","Virginia","Bristol City",2000,16.566667
+"51-36-2","Virginia","Charles",2000,13.916981
+"51-41-3","Virginia","Chesterfield",2000,15.337838
+"51-59-30","Virginia","Fairfax",2000,14.187107
+"51-87-14","Virginia","Henrico",2000,14.714655
+"51-107-1005","Virginia","Loudoun",2000,13.807826
+"51-700-13","Virginia","Newport News City",2000,13.133628
+"51-710-24","Virginia","Norfolk City",2000,13.835043
+"51-139-4","Virginia","Page",2000,13.82243
+"51-770-14","Virginia","Roanoke City",2000,16.044828
+"51-775-10","Virginia","Salem City",2000,15.817949
+"51-810-8","Virginia","Virginia Beach City",2000,13.180172
+"51-13-20","Virginia","Arlington",2001,14.798413
+"51-520-6","Virginia","Bristol City",2001,15.203604
+"51-36-2","Virginia","Charles",2001,13.611538
+"51-550-12","Virginia","Chesapeake City",2001,13.390415
+"51-41-3","Virginia","Chesterfield",2001,13.80566
+"51-59-5001","Virginia","Fairfax",2001,14.485849
+"51-87-14","Virginia","Henrico",2001,13.526724
+"51-87-15","Virginia","Henrico",2001,13.030435
+"51-107-1005","Virginia","Loudoun",2001,14.15625
+"51-680-14","Virginia","Lynchburg City",2001,14.407826
+"51-700-13","Virginia","Newport News City",2001,12.110092
+"51-710-24","Virginia","Norfolk City",2001,13.468182
+"51-139-4","Virginia","Page",2001,13.285345
+"51-760-20","Virginia","Richmond City",2001,14.70338
+"51-770-14","Virginia","Roanoke City",2001,14.825833
+"51-775-10","Virginia","Salem City",2001,15.207826
+"51-810-8","Virginia","Virginia Beach City",2001,12.772414
+"51-13-20","Virginia","Arlington",2002,15.044167
+"51-520-6","Virginia","Bristol City",2002,14.107965
+"51-36-2","Virginia","Charles",2002,12.502632
+"51-550-12","Virginia","Chesapeake City",2002,11.896096
+"51-41-3","Virginia","Chesterfield",2002,13.523009
+"51-59-30","Virginia","Fairfax",2002,13.249284
+"51-59-5001","Virginia","Fairfax",2002,14.236283
+"51-650-4","Virginia","Hampton City",2002,11.607018
+"51-87-14","Virginia","Henrico",2002,13.69115
+"51-87-15","Virginia","Henrico",2002,13.082203
+"51-107-1005","Virginia","Loudoun",2002,13.578632
+"51-680-14","Virginia","Lynchburg City",2002,13.885981
+"51-700-13","Virginia","Newport News City",2002,11.901754
+"51-710-24","Virginia","Norfolk City",2002,12.699153
+"51-139-4","Virginia","Page",2002,13.138136
+"51-760-20","Virginia","Richmond City",2002,13.559091
+"51-770-14","Virginia","Roanoke City",2002,14.437815
+"51-775-10","Virginia","Salem City",2002,15.032773
+"51-810-8","Virginia","Virginia Beach City",2002,12.457522
+"51-13-20","Virginia","Arlington",2003,14.181667
+"51-520-6","Virginia","Bristol City",2003,13.896522
+"51-36-2","Virginia","Charles",2003,12.363717
+"51-550-12","Virginia","Chesapeake City",2003,12.27147
+"51-41-3","Virginia","Chesterfield",2003,13.717241
+"51-59-1005","Virginia","Fairfax",2003,13.18
+"51-59-30","Virginia","Fairfax",2003,13.283573
+"51-59-5001","Virginia","Fairfax",2003,13.406604
+"51-650-4","Virginia","Hampton City",2003,12.488136
+"51-87-14","Virginia","Henrico",2003,13.931429
+"51-87-15","Virginia","Henrico",2003,12.811207
+"51-107-1005","Virginia","Loudoun",2003,13.1325
+"51-700-13","Virginia","Newport News City",2003,11.821053
+"51-710-24","Virginia","Norfolk City",2003,12.787395
+"51-139-4","Virginia","Page",2003,12.458261
+"51-760-20","Virginia","Richmond City",2003,13.77931
+"51-770-14","Virginia","Roanoke City",2003,13.579832
+"51-775-10","Virginia","Salem City",2003,13.831897
+"51-810-8","Virginia","Virginia Beach City",2003,12.777236
+"51-13-20","Virginia","Arlington",2004,14.535897
+"51-520-6","Virginia","Bristol City",2004,13.955263
+"51-36-2","Virginia","Charles",2004,12.2825
+"51-41-3","Virginia","Chesterfield",2004,13.196639
+"51-59-1005","Virginia","Fairfax",2004,13.6875
+"51-59-30","Virginia","Fairfax",2004,13.984195
+"51-59-5001","Virginia","Fairfax",2004,13.97193
+"51-650-4","Virginia","Hampton City",2004,12.216216
+"51-87-14","Virginia","Henrico",2004,13.221854
+"51-87-15","Virginia","Henrico",2004,12.461261
+"51-107-1005","Virginia","Loudoun",2004,13.933621
+"51-680-15","Virginia","Lynchburg City",2004,12.208475
+"51-710-24","Virginia","Norfolk City",2004,12.714876
+"51-139-4","Virginia","Page",2004,12.204348
+"51-770-14","Virginia","Roanoke City",2004,13.575
+"51-775-10","Virginia","Salem City",2004,14.333051
+"51-810-8","Virginia","Virginia Beach City",2004,12.402616
+"51-13-20","Virginia","Arlington",2005,15.328571
+"51-520-6","Virginia","Bristol City",2005,14.330579
+"51-36-2","Virginia","Charles",2005,12.936752
+"51-41-3","Virginia","Chesterfield",2005,14.039316
+"51-59-1005","Virginia","Fairfax",2005,14.291667
+"51-59-30","Virginia","Fairfax",2005,13.611272
+"51-59-5001","Virginia","Fairfax",2005,14.68
+"51-650-4","Virginia","Hampton City",2005,12.383333
+"51-87-14","Virginia","Henrico",2005,13.857726
+"51-87-15","Virginia","Henrico",2005,13.624299
+"51-107-1005","Virginia","Loudoun",2005,14.433333
+"51-680-15","Virginia","Lynchburg City",2005,13.399174
+"51-710-24","Virginia","Norfolk City",2005,13.571681
+"51-139-4","Virginia","Page",2005,14.017949
+"51-770-14","Virginia","Roanoke City",2005,15.041667
+"51-775-10","Virginia","Salem City",2005,16.029412
+"51-13-20","Virginia","Arlington",2006,12.984023
+"51-520-6","Virginia","Bristol City",2006,13.520661
+"51-36-2","Virginia","Charles",2006,12.038983
+"51-41-3","Virginia","Chesterfield",2006,13.127586
+"51-59-1005","Virginia","Fairfax",2006,12.733929
+"51-59-30","Virginia","Fairfax",2006,12.795509
+"51-59-5001","Virginia","Fairfax",2006,12.665421
+"51-650-4","Virginia","Hampton City",2006,12.210256
+"51-87-14","Virginia","Henrico",2006,13.171005
+"51-87-15","Virginia","Henrico",2006,12.614655
+"51-107-1005","Virginia","Loudoun",2006,12.25
+"51-680-15","Virginia","Lynchburg City",2006,12.626957
+"51-710-24","Virginia","Norfolk City",2006,12.322222
+"51-139-4","Virginia","Page",2006,12.228319
+"51-770-14","Virginia","Roanoke City",2006,14.216667
+"51-13-20","Virginia","Arlington",2007,13.8727125
+"51-520-6","Virginia","Bristol City",2007,13.911607
+"51-36-2","Virginia","Charles",2007,11.883621
+"51-41-3","Virginia","Chesterfield",2007,12.976106
+"51-59-1005","Virginia","Fairfax",2007,13.367826
+"51-59-30","Virginia","Fairfax",2007,12.60697
+"51-59-5001","Virginia","Fairfax",2007,13.536697
+"51-650-4","Virginia","Hampton City",2007,10.937815
+"51-87-14","Virginia","Henrico",2007,12.7962895
+"51-87-15","Virginia","Henrico",2007,12.391379
+"51-107-1005","Virginia","Loudoun",2007,12.839091
+"51-680-15","Virginia","Lynchburg City",2007,13.226316
+"51-710-24","Virginia","Norfolk City",2007,11.3359
+"51-139-4","Virginia","Page",2007,12.538983
+"51-770-14","Virginia","Roanoke City",2007,14.230252
+"51-770-15","Virginia","Roanoke City",2007,13.615362
+"51-165-3","Virginia","Rockingham",2007,13.758036
+"51-810-8","Virginia","Virginia Beach City",2007,11.176836
+"51-520-6","Virginia","Bristol City",2008,10.589167
+"51-36-2","Virginia","Charles",2008,10.518333
+"51-41-3","Virginia","Chesterfield",2008,11.301639
+"51-59-30","Virginia","Fairfax",2008,11.133141
+"51-59-5001","Virginia","Fairfax",2008,11.778448
+"51-69-10","Virginia","Frederick",2008,12.063333
+"51-650-4","Virginia","Hampton City",2008,11.210526
+"51-87-14","Virginia","Henrico",2008,10.826919
+"51-87-15","Virginia","Henrico",2008,10.458475
+"51-107-1005","Virginia","Loudoun",2008,11.531356
+"51-680-15","Virginia","Lynchburg City",2008,10.028814
+"51-710-24","Virginia","Norfolk City",2008,13.638272
+"51-139-4","Virginia","Page",2008,10.471186
+"51-770-14","Virginia","Roanoke City",2008,12.0175
+"51-770-15","Virginia","Roanoke City",2008,11.575143
+"51-165-3","Virginia","Rockingham",2008,11.498198
+"51-810-8","Virginia","Virginia Beach City",2008,11.743605
+"51-3-1","Virginia","Albemarle",2009,8.346281
+"51-13-20","Virginia","Arlington",2009,10.077872
+"51-520-6","Virginia","Bristol City",2009,9.244915
+"51-36-2","Virginia","Charles",2009,8.541964
+"51-41-3","Virginia","Chesterfield",2009,9.188793
+"51-59-1005","Virginia","Fairfax",2009,9.422034
+"51-59-30","Virginia","Fairfax",2009,9.753026
+"51-59-5001","Virginia","Fairfax",2009,9.664957
+"51-69-10","Virginia","Frederick",2009,10.354237
+"51-87-14","Virginia","Henrico",2009,9.192856
+"51-87-15","Virginia","Henrico",2009,8.765254
+"51-107-1005","Virginia","Loudoun",2009,9.180833
+"51-680-15","Virginia","Lynchburg City",2009,8.381148
+"51-710-24","Virginia","Norfolk City",2009,9.4556355
+"51-139-4","Virginia","Page",2009,8.823276
+"51-770-15","Virginia","Roanoke City",2009,9.407542
+"51-165-3","Virginia","Rockingham",2009,9.753333
+"51-775-11","Virginia","Salem City",2009,9.661157
+"51-810-8","Virginia","Virginia Beach City",2009,9.153736
+"51-3-1","Virginia","Albemarle",2010,9.424167
+"51-510-9","Virginia","Alexandria City",2010,11.285345
+"51-520-6","Virginia","Bristol City",2010,10.830508
+"51-36-2","Virginia","Charles",2010,9.402439
+"51-41-3","Virginia","Chesterfield",2010,10.218182
+"51-59-30","Virginia","Fairfax",2010,9.940782
+"51-69-10","Virginia","Frederick",2010,10.807627
+"51-87-14","Virginia","Henrico",2010,9.864307
+"51-87-15","Virginia","Henrico",2010,9.658678
+"51-107-1005","Virginia","Loudoun",2010,10.248718
+"51-680-15","Virginia","Lynchburg City",2010,9.804274
+"51-710-24","Virginia","Norfolk City",2010,10.297131
+"51-139-4","Virginia","Page",2010,10.240164
+"51-770-15","Virginia","Roanoke City",2010,10.205128
+"51-165-3","Virginia","Rockingham",2010,11.262393
+"51-775-11","Virginia","Salem City",2010,10.408403
+"51-810-8","Virginia","Virginia Beach City",2010,9.846875
+"51-3-1","Virginia","Albemarle",2011,8.488983
+"51-510-9","Virginia","Alexandria City",2011,10.2125
+"51-520-6","Virginia","Bristol City",2011,9.779339
+"51-36-2","Virginia","Charles",2011,8.841071
+"51-41-3","Virginia","Chesterfield",2011,9.3792
+"51-59-30","Virginia","Fairfax",2011,9.247592
+"51-69-10","Virginia","Frederick",2011,9.991964
+"51-650-8","Virginia","Hampton City",2011,9.134454
+"51-87-14","Virginia","Henrico",2011,9.301071
+"51-107-1005","Virginia","Loudoun",2011,9.070339
+"51-680-15","Virginia","Lynchburg City",2011,8.383929
+"51-710-24","Virginia","Norfolk City",2011,10.341356
+"51-139-4","Virginia","Page",2011,8.671429
+"51-770-15","Virginia","Roanoke City",2011,10.174203
+"51-165-3","Virginia","Rockingham",2011,9.544068
+"51-775-11","Virginia","Salem City",2011,9.864286
+"51-810-8","Virginia","Virginia Beach City",2011,9.620917
+"51-3-1","Virginia","Albemarle",2012,7.765833
+"51-13-20","Virginia","Arlington",2012,9.432324
+"51-520-6","Virginia","Bristol City",2012,8.788525
+"51-36-2","Virginia","Charles",2012,8.09569
+"51-41-3","Virginia","Chesterfield",2012,8.879167
+"51-59-30","Virginia","Fairfax",2012,8.744509
+"51-69-10","Virginia","Frederick",2012,9.818852
+"51-650-8","Virginia","Hampton City",2012,7.695833
+"51-87-14","Virginia","Henrico",2012,8.70878
+"51-87-15","Virginia","Henrico",2012,8.294574
+"51-107-1005","Virginia","Loudoun",2012,9.038739
+"51-680-15","Virginia","Lynchburg City",2012,7.603478
+"51-710-24","Virginia","Norfolk City",2012,8.1869055
+"51-139-4","Virginia","Page",2012,8.321667
+"51-770-15","Virginia","Roanoke City",2012,9.074928
+"51-165-3","Virginia","Rockingham",2012,8.800847
+"51-810-8","Virginia","Virginia Beach City",2012,8.257681
+"51-3-1","Virginia","Albemarle",2013,7.557983
+"51-13-20","Virginia","Arlington",2013,8.9000175
+"51-520-6","Virginia","Bristol City",2013,8.529204
+"51-36-2","Virginia","Charles",2013,7.683065
+"51-59-30","Virginia","Fairfax",2013,8.338068
+"51-69-10","Virginia","Frederick",2013,8.82562
+"51-650-8","Virginia","Hampton City",2013,7.114912
+"51-87-14","Virginia","Henrico",2013,8.17484
+"51-87-15","Virginia","Henrico",2013,7.833333
+"51-107-1005","Virginia","Loudoun",2013,8.482727
+"51-680-15","Virginia","Lynchburg City",2013,7.405932
+"51-710-24","Virginia","Norfolk City",2013,7.4777065
+"51-139-4","Virginia","Page",2013,7.191597
+"51-165-3","Virginia","Rockingham",2013,8.382645
+"51-810-8","Virginia","Virginia Beach City",2013,7.747339
+"51-3-1","Virginia","Albemarle",2014,7.43
+"51-13-20","Virginia","Arlington",2014,8.774101
+"51-520-6","Virginia","Bristol City",2014,8.563025
+"51-36-2","Virginia","Charles",2014,7.848718
+"51-41-3","Virginia","Chesterfield",2014,8.395
+"51-59-30","Virginia","Fairfax",2014,8.17069
+"51-69-10","Virginia","Frederick",2014,8.929412
+"51-650-8","Virginia","Hampton City",2014,7.547541
+"51-87-14","Virginia","Henrico",2014,8.217959
+"51-87-15","Virginia","Henrico",2014,8.173643
+"51-107-1005","Virginia","Loudoun",2014,8.453913
+"51-680-15","Virginia","Lynchburg City",2014,7.674783
+"51-710-24","Virginia","Norfolk City",2014,7.789396
+"51-139-4","Virginia","Page",2014,7.955738
+"51-161-1004","Virginia","Roanoke",2014,8.090782
+"51-165-3","Virginia","Rockingham",2014,8.661667
+"51-775-11","Virginia","Salem City",2014,8.504167
+"51-810-8","Virginia","Virginia Beach City",2014,8.082044
+"51-3-1","Virginia","Albemarle",2015,7.177686
+"51-13-20","Virginia","Arlington",2015,9.109746
+"51-520-6","Virginia","Bristol City",2015,7.477679
+"51-36-2","Virginia","Charles",2015,7.565289
+"51-41-3","Virginia","Chesterfield",2015,8.269421
+"51-59-30","Virginia","Fairfax",2015,7.978711
+"51-69-10","Virginia","Frederick",2015,9.028926
+"51-650-8","Virginia","Hampton City",2015,7.213913
+"51-87-14","Virginia","Henrico",2015,7.832076
+"51-87-15","Virginia","Henrico",2015,7.7432
+"51-107-1005","Virginia","Loudoun",2015,9.00708
+"51-680-15","Virginia","Lynchburg City",2015,7.165517
+"51-710-24","Virginia","Norfolk City",2015,7.7198465
+"51-161-1004","Virginia","Roanoke",2015,7.667529
+"51-165-3","Virginia","Rockingham",2015,8.341667
+"51-775-11","Virginia","Salem City",2015,8.489831
+"51-810-8","Virginia","Virginia Beach City",2015,7.736364
+"51-3-1","Virginia","Albemarle",2016,6.5325
+"51-13-20","Virginia","Arlington",2016,7.557276
+"51-520-6","Virginia","Bristol City",2016,7.984874
+"51-36-2","Virginia","Charles",2016,6.505645
+"51-41-3","Virginia","Chesterfield",2016,7.4048
+"51-59-30","Virginia","Fairfax",2016,6.687714
+"51-69-10","Virginia","Frederick",2016,7.410656
+"51-650-8","Virginia","Hampton City",2016,6.088889
+"51-87-14","Virginia","Henrico",2016,7.1099265
+"51-87-15","Virginia","Henrico",2016,6.982258
+"51-107-1005","Virginia","Loudoun",2016,7.067521
+"51-680-15","Virginia","Lynchburg City",2016,6.764167
+"51-710-24","Virginia","Norfolk City",2016,6.585345
+"51-165-3","Virginia","Rockingham",2016,7.386667
+"51-775-11","Virginia","Salem City",2016,7.642105
+"51-810-8","Virginia","Virginia Beach City",2016,6.717251
+"51-3-1","Virginia","Albemarle",2017,6.542975
+"51-13-20","Virginia","Arlington",2017,7.533889
+"51-520-6","Virginia","Bristol City",2017,7.207965
+"51-36-2","Virginia","Charles",2017,6.95082
+"51-41-4","Virginia","Chesterfield",2017,7.158197
+"51-59-30","Virginia","Fairfax",2017,6.916949
+"51-69-10","Virginia","Frederick",2017,7.5667495
+"51-650-8","Virginia","Hampton City",2017,6.333043
+"51-87-14","Virginia","Henrico",2017,7.27846
+"51-87-15","Virginia","Henrico",2017,7.161719
+"51-107-1005","Virginia","Loudoun",2017,7.317094
+"51-680-15","Virginia","Lynchburg City",2017,6.435965
+"51-710-24","Virginia","Norfolk City",2017,6.914876
+"51-760-25","Virginia","Richmond City",2017,8.248333
+"51-161-1004","Virginia","Roanoke",2017,6.593113
+"51-165-3","Virginia","Rockingham",2017,6.848739
+"51-775-11","Virginia","Salem City",2017,6.941071
+"51-3-1","Virginia","Albemarle",2018,6.209649
+"51-13-20","Virginia","Arlington",2018,7.408333
+"51-520-6","Virginia","Bristol City",2018,6.744828
+"51-36-2","Virginia","Charles",2018,6.477273
+"51-41-4","Virginia","Chesterfield",2018,6.576923
+"51-59-30","Virginia","Fairfax",2018,6.918209
+"51-69-10","Virginia","Frederick",2018,6.924451
+"51-650-8","Virginia","Hampton City",2018,6.027273
+"51-87-14","Virginia","Henrico",2018,6.856998
+"51-87-15","Virginia","Henrico",2018,6.729915
+"51-107-1005","Virginia","Loudoun",2018,6.972477
+"51-680-15","Virginia","Lynchburg City",2018,6.396429
+"51-710-24","Virginia","Norfolk City",2018,6.600909
+"51-760-25","Virginia","Richmond City",2018,8.00431
+"51-165-3","Virginia","Rockingham",2018,6.821739
+"51-775-11","Virginia","Salem City",2018,6.999115
+"51-3-1","Virginia","Albemarle",2019,6.393103
+"51-13-20","Virginia","Arlington",2019,7.7358605
+"51-520-6","Virginia","Bristol City",2019,6.487179
+"51-36-2","Virginia","Charles",2019,6.647414
+"51-41-4","Virginia","Chesterfield",2019,6.724786
+"51-59-30","Virginia","Fairfax",2019,7.208659
+"51-69-10","Virginia","Frederick",2019,7.2783495
+"51-650-8","Virginia","Hampton City",2019,6.252101
+"51-87-14","Virginia","Henrico",2019,6.917742
+"51-87-15","Virginia","Henrico",2019,6.831624
+"51-107-1005","Virginia","Loudoun",2019,7.218333
+"51-680-15","Virginia","Lynchburg City",2019,6.307407
+"51-710-24","Virginia","Norfolk City",2019,7.063025
+"51-760-25","Virginia","Richmond City",2019,7.828448
+"51-161-1004","Virginia","Roanoke",2019,6.32521
+"51-165-3","Virginia","Rockingham",2019,7.061983
+"51-775-11","Virginia","Salem City",2019,6.670339
+"51-810-8","Virginia","Virginia Beach City",2019,6.788696
+"51-3-1","Virginia","Albemarle",2020,5.554237
+"51-13-20","Virginia","Arlington",2020,6.4921205
+"51-520-6","Virginia","Bristol City",2020,6.05
+"51-36-2","Virginia","Charles",2020,5.589831
+"51-41-4","Virginia","Chesterfield",2020,5.570339
+"51-59-30","Virginia","Fairfax",2020,5.709821
+"51-69-10","Virginia","Frederick",2020,6.4141665
+"51-87-14","Virginia","Henrico",2020,6.0292555
+"51-87-15","Virginia","Henrico",2020,5.650413
+"51-680-15","Virginia","Lynchburg City",2020,5.365455
+"51-760-25","Virginia","Richmond City",2020,6.796639
+"51-161-1004","Virginia","Roanoke",2020,5.678448
+"51-165-3","Virginia","Rockingham",2020,6.059322
+"51-775-11","Virginia","Salem City",2020,5.944545
+"51-3-1","Virginia","Albemarle",2021,6.644167
+"51-13-20","Virginia","Arlington",2021,7.9021185
+"51-520-6","Virginia","Bristol City",2021,7.228448
+"51-36-2","Virginia","Charles",2021,6.927586
+"51-41-4","Virginia","Chesterfield",2021,7.019167
+"51-59-30","Virginia","Fairfax",2021,7.111111
+"51-69-10","Virginia","Frederick",2021,7.6597865
+"51-87-14","Virginia","Henrico",2021,7.634823
+"51-87-15","Virginia","Henrico",2021,7.143802
+"51-107-1005","Virginia","Loudoun",2021,7.378261
+"51-680-15","Virginia","Lynchburg City",2021,6.577311
+"51-710-24","Virginia","Norfolk City",2021,7.172549
+"51-760-25","Virginia","Richmond City",2021,8.265546
+"51-165-3","Virginia","Rockingham",2021,7.371074
+"51-775-11","Virginia","Salem City",2021,6.9975
+"51-3-1","Virginia","Albemarle",2022,5.774336
+"51-13-20","Virginia","Arlington",2022,6.653108
+"51-520-6","Virginia","Bristol City",2022,6.199138
+"51-36-2","Virginia","Charles",2022,5.819658
+"51-41-4","Virginia","Chesterfield",2022,5.793443
+"51-69-10","Virginia","Frederick",2022,6.579911
+"51-87-14","Virginia","Henrico",2022,6.21
+"51-87-15","Virginia","Henrico",2022,5.999174
+"51-107-1005","Virginia","Loudoun",2022,6.302632
+"51-680-15","Virginia","Lynchburg City",2022,5.740517
+"51-710-24","Virginia","Norfolk City",2022,6.339286
+"51-760-25","Virginia","Richmond City",2022,6.718333
+"51-165-3","Virginia","Rockingham",2022,6.524107
+"51-775-11","Virginia","Salem City",2022,6.382645
+"51-810-8","Virginia","Virginia Beach City",2022,6.500917
+"51-13-20","Virginia","Arlington",2023,9.14386
+"51-520-6","Virginia","Bristol City",2023,8.333333
+"51-41-4","Virginia","Chesterfield",2023,7.871171
+"51-69-10","Virginia","Frederick",2023,8.839232
+"51-87-14","Virginia","Henrico",2023,7.959167
+"51-87-15","Virginia","Henrico",2023,8.034746
+"51-107-1005","Virginia","Loudoun",2023,8.249123
+"51-680-15","Virginia","Lynchburg City",2023,7.657983
+"51-760-25","Virginia","Richmond City",2023,8.650833
+"51-165-3","Virginia","Rockingham",2023,8.356303
+"51-775-11","Virginia","Salem City",2023,8.030833
+"51-13-20","Virginia","Arlington",2024,6.6992685
+"51-520-6","Virginia","Bristol City",2024,6.313559
+"51-69-10","Virginia","Frederick",2024,6.853285
+"51-87-14","Virginia","Henrico",2024,6.39478
+"51-87-15","Virginia","Henrico",2024,6.179832
+"51-680-15","Virginia","Lynchburg City",2024,5.594915
+"51-760-25","Virginia","Richmond City",2024,6.957983
+"51-775-11","Virginia","Salem City",2024,6.252941
+"51-13-20","Virginia","Arlington",2025,6.684685
+"51-69-10","Virginia","Frederick",2025,7.3320465
+"51-87-14","Virginia","Henrico",2025,6.460504
+"51-680-15","Virginia","Lynchburg City",2025,5.9
+"51-760-25","Virginia","Richmond City",2025,7.175652
+"51-775-11","Virginia","Salem City",2025,6.30708
